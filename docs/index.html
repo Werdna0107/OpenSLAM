@@ -23,7 +23,7 @@
 <meta name="twitter:title" content="OpenSLAM — handheld LiDAR SLAM scanner you can build">
 <meta name="twitter:description" content="OpenSLAM is an open-hardware handheld LiDAR SLAM scanner built on Livox Mid-360 and NanoPi Zero 2. Download STL files and software, or book a remote setup.">
 <meta name="twitter:image" content="https://werdna0107.github.io/OpenSLAM/img/og.jpg">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Product", "name": "OpenSLAM", "description": "OpenSLAM is an open-hardware handheld LiDAR SLAM scanner built on Livox Mid-360 and NanoPi Zero 2. Download STL files and software, or book a remote setup.", "image": "https://werdna0107.github.io/OpenSLAM/img/hero.jpg", "brand": {"@type": "Brand", "name": "A2"}, "url": "https://werdna0107.github.io/OpenSLAM/", "sameAs": ["https://github.com/Werdna0107/OpenSLAM", "https://www.youtube.com/@a2-lab", "https://t.me/a2blog"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is OpenSLAM free?", "acceptedAnswer": {"@type": "Answer", "text": "The hardware design and STL files are published under the MIT license. Remote software setup is a paid option."}}, {"@type": "Question", "name": "How does remote setup work?", "acceptedAnswer": {"@type": "Answer", "text": "You insert a microSD card into your PC and join a short remote session. We provide the license file and run the SD Card Installer. Then you put the card in the scanner and it is ready."}}, {"@type": "Question", "name": "Can I pay with advertising?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you have an audience in scanning, surveying, construction tech or robotics. Message us on Telegram and tell us about your channel."}}, {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "We compared OpenSLAM clouds with total station measurements on a real site. The comparison video is on our YouTube channel."}}, {"@type": "Question", "name": "Can I get colored point clouds?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mount an Insta360 camera on the optional V-mount plate. The pipeline colors the cloud from the 360° footage and builds a panoramic tour."}}, {"@type": "Question", "name": "Do you work with teams outside Russia?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Setup and support are remote, so your location does not matter."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Product", "name": "OpenSLAM", "description": "OpenSLAM is an open-hardware handheld LiDAR SLAM scanner built on Livox Mid-360 and NanoPi Zero 2. Download STL files and software, or book a remote setup.", "image": "https://werdna0107.github.io/OpenSLAM/img/hero.png", "brand": {"@type": "Brand", "name": "A2"}, "url": "https://werdna0107.github.io/OpenSLAM/", "sameAs": ["https://github.com/Werdna0107/OpenSLAM", "https://www.youtube.com/@a2-lab", "https://t.me/a2blog"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is OpenSLAM free?", "acceptedAnswer": {"@type": "Answer", "text": "The hardware design and STL files are published under the MIT license. Remote software setup is a paid option."}}, {"@type": "Question", "name": "How does remote setup work?", "acceptedAnswer": {"@type": "Answer", "text": "You insert a microSD card into your PC and join a short remote session. We provide the license file and run the SD Card Installer. Then you put the card in the scanner and it is ready."}}, {"@type": "Question", "name": "Can I pay with advertising?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you have an audience in scanning, surveying, construction tech or robotics. Message us on Telegram and tell us about your channel."}}, {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "We compared OpenSLAM clouds with total station measurements on a real site. The comparison video is on our YouTube channel."}}, {"@type": "Question", "name": "Can I get colored point clouds?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mount an Insta360 camera on the optional V-mount plate. The pipeline colors the cloud from the 360° footage and builds a panoramic tour."}}, {"@type": "Question", "name": "Do you work with teams outside Russia?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Setup and support are remote, so your location does not matter."}}]}]</script>
 <!-- Analytics: paste your GA4 measurement ID below and uncomment (see DEPLOY.md) -->
 <!--
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -220,7 +220,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <h1 style="margin-top:16px">Walk through a building. <em>Walk out with a point cloud.</em></h1>
     </div>
     <div>
-      <p class="lede">A compact SLAM scanner for architects, surveyors and construction teams. Livox Mid-360, NanoPi Zero 2, four 3D-printed parts. Assembly takes 5–10 minutes.</p>
+      <p class="lede">A compact SLAM scanner for architects, surveyors and construction teams. Livox Mid-360, NanoPi Zero 2, redesigned 3D-printed parts and a V-mount battery.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#setup">Book a remote setup</a>
         <a class="btn btn-ghost" href="#download">Download files</a>
@@ -228,7 +228,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     </div>
   </div>
   <figure class="hero-img">
-    <img src="img/hero.jpg" width="1533" height="1026" alt="OpenSLAM handheld scanner with a point cloud of a colonnaded building it captured">
+    <img src="img/hero.png" width="1534" height="1025" alt="OpenSLAM handheld scanner with a point cloud of a colonnaded building it captured">
   </figure>
   <div class="wrap hud" aria-label="Scanner summary">
     <span>LIDAR <b>Livox Mid-360 / 360S</b></span>
@@ -245,37 +245,36 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <div class="sec-head">
       <span class="eyebrow">Hardware</span>
       <h2>Parts you can source anywhere</h2>
-      <p>A LiDAR, a single-board computer, a powerbank, a microSD card, a few screws and four printed parts. Only a screwdriver with M3 and M2.5 bits is needed.</p>
+      <p>A LiDAR, a single-board computer, a battery and six printed part designs. Example links show what to look for; choose your own seller.</p>
     </div>
     <div class="hw">
       <div class="gallery">
-        <figure class="plate wide"><img src="img/components-main.jpg" width="1030" height="1030" loading="lazy" alt="Main components: Livox Mid-360 LiDAR, NanoPi Zero 2 board, powerbank and LiDAR cable"></figure>
-        <figure class="plate"><img src="img/components-small.jpg" width="1400" height="935" loading="lazy" alt="Small parts: V30 microSD card, USB-C PD 12 V trigger, V-mount, M3×8 and M2.5×12 screws, 1/4 inch fixator"></figure>
-        <figure class="plate"><img src="img/components-printed.jpg" width="1030" height="1030" loading="lazy" alt="3D-printed parts: LiDAR guard, head and stand"></figure>
+        <figure class="plate wide"><img src="img/components-main.png" loading="lazy" alt="Main components"></figure>
+        <figure class="plate"><img src="img/components-small.png" loading="lazy" alt="Small components"></figure>
+        <figure class="plate"><img src="img/components_printed.png" loading="lazy" alt="Printed parts"></figure>
       </div>
-      <div class="table-scroll">
-        <table>
-          <thead><tr><th>Part</th><th>Notes</th></tr></thead>
-          <tbody>
-            <tr><td>Livox Mid-360</td><td>Main sensor. Mid-360S also supported</td></tr>
-            <tr><td>NanoPi Zero 2</td><td>Wi-Fi module required, no eMMC needed</td></tr>
-            <tr><td>microSD card</td><td>64 GB minimum, U3/V30 or faster</td></tr>
-            <tr><td>Powerbank</td><td>Two outputs: 10 W+ and 12/20 V PD. Tested: HPS99</td></tr>
-            <tr><td>LiDAR cable</td><td>Rigid 0.5 m or flexible 0.2 m</td></tr>
-            <tr><td>USB-C PD trigger</td><td>12 or 20 V, soldered to the power end</td></tr>
-            <tr><td>V-mount plate</td><td>Optional, for a panorama camera on top</td></tr>
-            <tr><td>M3×8 ×4</td><td>LiDAR to body</td></tr>
-            <tr><td>M2.5×12 ×4</td><td>NanoPi to body</td></tr>
-            <tr><td>Fixator 1/4"</td><td>Handle or tripod mount</td></tr>
-            <tr><td>Printed parts</td><td>head, guard, stand, cover · PLA or PETG · 0.2 mm · supports on body only</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <div class="table-scroll"><p>Links are examples only; you choose the seller and should verify specifications.</p><table><thead><tr><th>Part / example</th><th>Notes</th></tr></thead><tbody>
+<tr><td><a href="https://ali.click/hn7ft1a">LiDAR</a></td><td>Livox Mid-360 or Mid-360S</td></tr>
+<tr><td><a href="https://ali.click/ei7ft1a">LiDAR cable</a></td><td>20 cm</td></tr>
+<tr><td><a href="https://ali.click/rzleu1z">NanoPi Zero 2 (plate)</a></td><td>2 GB RAM, without eMMC</td></tr>
+<tr><td><a href="https://ali.click/g67ft1f">Battery</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/ms8ft1c">USB-C cable</a></td><td>At least one right-angle connector; the other may be straight or right-angle. Prefer 25 cm; maximum 50 cm.</td></tr>
+<tr><td><a href="https://ali.click/9oleu1q">Fixator</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/dt6ft1o">V-mount</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/yqleu14">D-Tap connector</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/huleu1j">XT30 female cable</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/fyleu1o">Wi-Fi module</a></td><td>Not needed separately if included with the NanoPi kit.</td></tr>
+<tr><td><a href="https://ali.click/08meu1o">M2.5 × 10 screws</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/l9meu1k">M3 × 6 screws</a></td><td></td></tr>
+<tr><td><a href="https://ali.click/yemeu14">microSD card</a></td><td>64–128 GB, V30. Choose carefully: counterfeit cards are common.</td></tr>
+<tr><td><a href="https://ali.click/wgoeu1b">1/4-inch screw</a></td><td>1 pc; optional and not shown in the component collages. Used to attach the stand to the battery in the build below.</td></tr>
+</tbody></table></div>
     </div>
   </section>
 
   <hr class="rule">
 
+<section id="assembly"><div class="sec-head"><span class="eyebrow">Assembly</span><h2>Build the scanner</h2></div><ol><li>Print stand, cover, head main and head secondary in PETG (one of each).</li><li>Print two embedded big and four embedded small parts in TPU.</li><li>Cut the XT30 female cable in half. Keep the half with the XT30 connector and solder a D-Tap connector to its free end. Check polarity before connecting power.</li><li>Attach the stand to the battery with the 1/4-inch screw, if using this mounting method.</li><li>Open the NanoPi case and remove the board. Install the Wi-Fi module in its M.2 connector. Unstick the antenna leads taped to the bottom of the case and connect them to the Wi-Fi module. Reinstall the board and replace the case cover; do not tighten the cover screws yet.</li><li>Connect the 20 cm LiDAR cable to the LiDAR.</li><li>Attach the V-mounts and fixators to the top and bottom faces of head main. Use the small holes for the anti-twist screws and the large holes for the 1/4-inch screws. Place each V-mount on the outside; from the inside, thread the 1/4-inch screw into the fixator and tighten.</li><li>Place the LiDAR against head main with its cable inside the housing. Align the holes and secure the LiDAR through the base of head main with M3 × 6 screws. Close the holes in the underside with the embedded small parts.</li><li>Connect the LiDAR cable&#x27;s RJ45 connector to the NanoPi Ethernet port. Connect the right-angle end of the USB-C cable to the NanoPi. Carefully place the NanoPi inside head main, align its mounting holes with those at the rear of the housing, and secure it with M2.5 × 10 screws. Route the other end of the USB-C cable out through the opening in the side of head main.</li><li>Insert the XT30 cable from the outside through the opening in head secondary. Route it to the LiDAR cable and connect the two XT30 connectors.</li><li>Make one cut in each embedded big part, from an outer edge to the centre. Pass the USB-C cable through one and the XT30 cable through the other. Insert the parts into the large openings in head main.</li><li>Carefully snap head secondary into head main without forcing it. Adjust the cable lengths on both sides of the scanner.</li><li>Attach the mating half of one V-mount, with its anti-twist screw, to the battery. The mating half of the second V-mount is intended for an Insta360 panoramic camera.</li><li>Snap the battery onto head main using the V-mount. Place the cover over the scanner&#x27;s hemisphere. The scanner is ready.</li></ol><p>Example point clouds: <a href="https://drive.google.com/file/d/1MuYPb2aaKWZ3yW0itXUSNs9wt5p9z5ZE/view?usp=sharing">colored</a> · <a href="https://drive.google.com/file/d/1NvgK6UNGX4RHYU6Bg1Qwi8ZiGJBbWHhA/view?usp=sharing">uncolored</a></p><p>Previous versions: <a href="https://github.com/Werdna0107/OpenSLAM/releases/tag/pre-redesign-2026-12">previous revision</a> · <a href="https://github.com/Werdna0107/OpenSLAM/releases/tag/legacy-emmc-2026-09">legacy eMMC release</a>.</p></section><hr class="rule">
   <section id="download">
     <div class="sec-head">
       <span class="eyebrow">Download</span>
@@ -288,20 +287,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
         <h3>A2 mapper — builds the point cloud</h3>
         <p>Our own SLAM engine. Reads the scanner's .bin recordings and writes a .las cloud and a trajectory, with optional control-point (RTK) correction. Runs on your own device.</p>
         <ul class="files">
-          <li><a href="https://github.com/Werdna0107/A2-slam/raw/main/v4/A2-mapper-v4.exe">A2-mapper-v4.exe <span>1.6 MB</span></a></li>
-          <li><a href="https://github.com/Werdna0107/A2-slam/raw/main/v4/A2-mapper-v4.apk">A2-mapper-v4.apk <span>22 MB</span></a></li>
+          <li><a href="https://github.com/Werdna0107/OpenSLAM/raw/main/software/A2-mapper-v5.exe">A2-mapper-v5.exe <span>1.6 MB</span></a></li>
+          <li><a href="https://github.com/Werdna0107/OpenSLAM/raw/main/software/A2-mapper_v5.apk">A2-mapper_v5.apk <span>19 MB</span></a></li>
           <li><a href="https://github.com/Werdna0107/A2-slam">Docs and all versions <span>GitHub</span></a></li>
         </ul>
       </div>
       <div class="dl-card">
         <span class="kind">3D print · STL</span>
         <h3>Scanner body</h3>
-        <p>Four parts, PLA or PETG.</p>
+        <p>Four PETG parts and two flexible TPU part designs.</p>
         <ul class="files">
-          <li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/head.stl">head.stl <span>73 KB</span></a></li>
-          <li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/guard.stl">guard.stl <span>205 KB</span></a></li>
-          <li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/stand.stl">stand.stl <span>66 KB</span></a></li>
-          <li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/cover.stl">cover.stl <span>178 KB</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/stand.stl">stand.stl <span>PETG · 1 pcs</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/cover.stl">cover.stl <span>PETG · 1 pcs</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/head%20main.stl">head main.stl <span>PETG · 1 pcs</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/head%20secondary.stl">head secondary.stl <span>PETG · 1 pcs</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/embedded%20big.stl">embedded big.stl <span>TPU · 2 pcs</span></a></li>
+<li><a href="https://github.com/Werdna0107/OpenSLAM/blob/main/stl/embedded%20small.stl">embedded small.stl <span>TPU · 4 pcs</span></a></li>
         </ul>
       </div>
       <div class="dl-card">
@@ -358,7 +359,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <h2>From power-on to point cloud</h2>
     </div>
     <ol class="steps">
-      <li><span class="n">01</span><h3>Power on</h3><p>Connect the powerbank. Recording starts automatically.</p></li>
+      <li><span class="n">01</span><h3>Power on</h3><p>Connect the battery. Recording starts automatically.</p></li>
       <li><span class="n">02</span><h3>Hold still for 5 s</h3><p>Keep the scanner flat and still, then lift it slowly.</p></li>
       <li><span class="n">03</span><h3>Walk the space</h3><p>Follow the live map and the scanning tips in the app.</p></li>
       <li><span class="n">04</span><h3>Stop</h3><p>From the app, or just disconnect the power.</p></li>
@@ -376,9 +377,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <p>Short clips from our YouTube channel: assembly, a full scan, the app, and an accuracy test.</p>
     </div>
     <div class="vids">
-      <a class="vid" href="https://youtube.com/shorts/SkXs5TkPnAA">
-        <span class="thumb"><img src="img/yt-SkXs5TkPnAA.jpg" width="1280" height="720" loading="lazy" alt="Video thumbnail: scanner assembly"><i aria-hidden="true">▶</i></span>
-        <span class="eyebrow">Short</span><h3>Assembly in 5–10 minutes</h3>
+      <a class="vid" href="https://youtube.com/shorts/82K1nmpbCYk?is=v_bA4Zt3C38s0R2G">
+        <span class="thumb"><img src="img/hero.png" width="1280" height="720" loading="lazy" alt="Video thumbnail: scanner assembly"><i aria-hidden="true">▶</i></span>
+        <span class="eyebrow">Short</span><h3>Scanner overview</h3>
       </a>
       <a class="vid" href="https://youtube.com/shorts/bw-Ms9yZcY4">
         <span class="thumb"><img src="img/yt-bw-Ms9yZcY4.jpg" width="1280" height="720" loading="lazy" alt="Video thumbnail: full scanning process"><i aria-hidden="true">▶</i></span>
